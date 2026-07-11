@@ -1,6 +1,10 @@
 /* CSS Variables */
 
 :root {
+
+   
+    
+
     --primary-color: #0C2C47;
     --secondary-color: #2D5652;
     --navy-blue: #0C2C47;
@@ -2296,4 +2300,66 @@ a {
     left: 28px;
     top: 70px;
     z-index: 1;
+}
+
+/* Premium Founders & Leadership Cards styling */
+.founder-card {
+    background: var(--white) !important;
+    border: 1px solid var(--border-color) !important;
+    border-radius: 20px !important;
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1) !important;
+}
+
+.founder-card:hover {
+    transform: translateY(-10px) !important;
+    box-shadow: 0 30px 60px rgba(12, 44, 71, 0.12) !important;
+    border-color: var(--accent-color) !important;
+}
+
+.founder-card img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 6px solid var(--white) !important;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    transition: all 0.4s ease;
+}
+
+.founder-card:hover img {
+    transform: scale(1.05);
+    border-color: var(--accent-color) !important;
+}
+
+.founder-circle-bg {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    transition: all 0.4s ease;
+}
+
+.founder-card:hover .founder-circle-bg {
+    transform: translate(4px, 4px);
+}
+
+.leadership-team-card {
+    background: var(--white) !important;
+    border: 1px solid var(--border-color) !important;
+    border-radius: 16px !important;
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1) !important;
+}
+
+.leadership-team-card:hover {
+    transform: translateY(-8px) !important;
+    box-shadow: 0 20px 40px rgba(12, 44, 71, 0.08) !important;
+    border-color: var(--primary-color) !important;
+}
+
+.leadership-team-card img {
+    transition: all 0.4s ease;
+}
+
+.leadership-team-card:hover img {
+    transform: scale(1.05);
+    border-color: var(--accent-color) !important;
 }
