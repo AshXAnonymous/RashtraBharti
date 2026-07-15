@@ -5,15 +5,17 @@
    
     
 
-    --primary-color: #0C2C47;
-    --secondary-color: #2D5652;
-    --navy-blue: #0C2C47;
-    --accent-color: #E2A54D;
-    --success-color: #97D3CD;
-    --text-color: #0C2C47;
-    --light-bg: #EFEAE6;
+    --primary-color: #E53935;
+    --primary-hover: #C62828;
+    --secondary-color: #D93A92;
+    --navy-blue: #263238;
+    --accent-color: #F4C430;
+    --success-color: #6AA84F;
+    --text-color: #263238;
+    --light-bg: #F7F8FA;
+    --section-bg: #EAF6FF;
     --white: #FFFFFF;
-    --border-color: #E4F2EA;
+    --border-color: #E4E8ED;
     --font-family: 'Outfit', sans-serif;
 }
 
@@ -89,7 +91,7 @@ a {
 }
 
 .btn-primary {
-    background: linear-gradient(135deg, var(--secondary-color), #97D3CD) !important;
+    background: linear-gradient(135deg, var(--secondary-color), #6AA84F) !important;
     border: none !important;
     color: white !important;
     box-shadow: 0 4px 10px rgba(45, 86, 82, 0.3) !important;
@@ -277,7 +279,7 @@ a {
 .hero-overlay {
     position: absolute;
     inset: 0;
-    background: linear-gradient(135deg, rgba(12, 44, 71, 0.92), rgba(45, 86, 82, 0.7));
+    background: linear-gradient(135deg, rgba(38,50,56,0.92), rgba(217,58,146,0.18));
     z-index: 1;
 }
 
