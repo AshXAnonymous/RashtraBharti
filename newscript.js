@@ -78,8 +78,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Function to initialize the Toppers Carousel
     const initCarousel = () => {
-        const trackers = document.querySelector('.toppers-track');
-        const marqueeBox = document.querySelector('.toppers-marquee');
+        const trackers = document.querySelector('.toppers-carousel-wrapper');
+        const marqueeBox = document.querySelector('.toppers-carousel-container');
 
         if (!trackers || !marqueeBox) return;
 

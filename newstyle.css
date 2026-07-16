@@ -1,21 +1,17 @@
 /* CSS Variables */
 
 :root {
-
-   
-    
-
-    --primary-color: #E53935;
-    --primary-hover: #C62828;
-    --secondary-color: #D93A92;
-    --navy-blue: #263238;
-    --accent-color: #F4C430;
-    --success-color: #6AA84F;
-    --text-color: #263238;
-    --light-bg: #F7F8FA;
-    --section-bg: #EAF6FF;
+    --primary-color: #5C2D91;
+    --primary-hover: #421F69;
+    --secondary-color: #1F1135;
+    --navy-blue: #1F1135;
+    --accent-color: #D4AF37;
+    --success-color: #2E7D32;
+    --text-color: #241C35;
+    --light-bg: #F8F6FC;
+    --section-bg: #EFEBF7;
     --white: #FFFFFF;
-    --border-color: #E4E8ED;
+    --border-color: #E2DAF0;
     --font-family: 'Outfit', sans-serif;
 }
 
@@ -50,25 +46,42 @@ a {
 .about-video-wrapper {
     position: relative;
     z-index: 1;
-    box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+    box-shadow: 0 20px 50px rgba(15, 37, 55, 0.12);
     border-radius: 16px;
     overflow: hidden;
+    transition: transform 0.4s cubic-bezier(0.25, 0.8, 0.25, 1), box-shadow 0.4s ease;
+}
+.about-video-wrapper:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 30px 60px rgba(15, 37, 55, 0.2);
 }
 .about-text-card {
-    background: var(--light-bg);
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
     padding: 30px;
     border-radius: 16px;
-    box-shadow: -20px 20px 50px rgba(0,0,0,0.08);
+    box-shadow: -20px 20px 50px rgba(15, 37, 55, 0.06);
     position: relative;
     z-index: 2;
     margin-left: -50px;
     margin-top: 50px;
+    transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+.about-text-card:hover {
+    transform: translateY(-5px);
+    box-shadow: -20px 30px 60px rgba(15, 37, 55, 0.12);
 }
 @media (max-width: 991px) {
     .about-text-card {
         margin-left: 0;
         margin-top: -30px;
-        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        box-shadow: 0 10px 30px rgba(15, 37, 55, 0.08);
+    }
+    .about-text-card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 15px 40px rgba(15, 37, 55, 0.14);
     }
 }
 
@@ -91,27 +104,35 @@ a {
 }
 
 .btn-primary {
-    background: linear-gradient(135deg, var(--secondary-color), #6AA84F) !important;
+    background: linear-gradient(135deg, var(--primary-color), var(--accent-color)) !important;
     border: none !important;
     color: white !important;
-    box-shadow: 0 4px 10px rgba(45, 86, 82, 0.3) !important;
-    transition: all 0.3s ease !important;
+    padding: 12px 28px !important;
+    border-radius: 50px !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.5px !important;
+    box-shadow: 0 6px 15px rgba(92, 45, 145, 0.25) !important;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1) !important;
 }
 .btn-primary:hover {
-    transform: translateY(-2px) !important;
-    box-shadow: 0 6px 15px rgba(45, 86, 82, 0.4) !important;
+    transform: translateY(-3px) scale(1.02) !important;
+    box-shadow: 0 10px 20px rgba(92, 45, 145, 0.4) !important;
 }
 
 .btn-warning {
     background: linear-gradient(135deg, var(--accent-color), #f7cf8e) !important;
     border: none !important;
     color: var(--navy-blue) !important;
-    box-shadow: 0 4px 10px rgba(226, 165, 77, 0.3) !important;
-    transition: all 0.3s ease !important;
+    padding: 12px 28px !important;
+    border-radius: 50px !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.5px !important;
+    box-shadow: 0 6px 15px rgba(212, 175, 55, 0.2) !important;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1) !important;
 }
 .btn-warning:hover {
-    transform: translateY(-2px) !important;
-    box-shadow: 0 6px 15px rgba(226, 165, 77, 0.4) !important;
+    transform: translateY(-3px) scale(1.02) !important;
+    box-shadow: 0 10px 20px rgba(212, 175, 55, 0.35) !important;
 }
 
 .hover-text-white:hover {
@@ -172,10 +193,11 @@ a {
 }
 
 .university-name h1 {
-    font-weight: 500;
+    font-weight: 700;
     font-size: 1.8rem;
-    line-height: 1;
-    font-family: serif;
+    line-height: 1.1;
+    font-family: var(--font-family);
+    letter-spacing: 0.5px;
 }
 
 .university-name h2 {
@@ -220,7 +242,7 @@ a {
 }
 
 .glass-nav {
-    background: rgba(15, 23, 42, 0.85) !important;
+    background: rgba(31, 17, 53, 0.85) !important;
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
     border-bottom: 1px solid rgba(255, 255, 255, 0.1);
@@ -279,7 +301,7 @@ a {
 .hero-overlay {
     position: absolute;
     inset: 0;
-    background: linear-gradient(135deg, rgba(38,50,56,0.92), rgba(217,58,146,0.18));
+    background: linear-gradient(135deg, rgba(31, 17, 53, 0.6) 0%, rgba(31, 17, 53, 0.2) 100%);
     z-index: 1;
 }
 
@@ -698,7 +720,7 @@ a {
 /* Our Toppers */
 .topper-card {
     border: 2px solid transparent !important;
-    background: linear-gradient(white, white) padding-box, linear-gradient(135deg, var(--primary-color), var(--accent-color)) border-box !important;
+    background: var(--primary-color);
     border-radius: 16px !important;
     box-shadow: 0 10px 20px rgba(0,0,0,0.05) !important;
     padding: 20px !important;
@@ -873,38 +895,22 @@ a {
     }
 }
 
-/* Toppers Marquee */
-
-.toppers-section {
-    background-color: var(--primary-color);
+/* Toppers Carousel / Marquee Container */
+.toppers-carousel-container {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+    padding: 20px 0;
 }
 
-.toppers-track {
+.toppers-carousel-wrapper {
+    display: flex;
+    gap: 24px;
     width: max-content;
-    /* animation: scrollToppers 25s linear infinite; */
-    padding: 20px 0;
-    /* Add padding to prevent clipping of scaled images */
     will-change: transform;
 }
 
-.toppers-track img {
-    transition: transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-    transform-origin: bottom center;
-    /* Anchor to bottom like a dock, or center? Dock is usually bottom. Let's try center for general pop */
-    transform-origin: center;
-}
 
-.toppers-track img:hover {
-    transform: scale(1.2);
-    z-index: 10;
-    position: relative;
-    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
-    /* Enhance pop effect */
-}
-
-.toppers-marquee:hover .toppers-track {
-    animation-play-state: paused;
-}
 
 @keyframes scrollToppers {
     0% {
@@ -988,7 +994,7 @@ a {
     padding: 30px 20px;
     transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
     background-color: #ffffff;
-    background-image: radial-gradient(#FFD700 5%, transparent 5%), radial-gradient(#ff5e62 5%, transparent 5%), radial-gradient(#002147 5%, transparent 5%), radial-gradient(#4CAF50 5%, transparent 5%), radial-gradient(#9C27B0 5%, transparent 5%);
+    background-image:none;
     background-position: 10px 10px, 40px 120px, 160px 20px, 140px 150px, 180px 80px;
     background-size: 15px 15px;
     background-repeat: repeat;
@@ -1443,41 +1449,40 @@ a {
     min-width: 280px;
     background: var(--white);
     border-radius: 20px;
-    padding: 30px 20px;
+    padding: 15px;
     text-align: center;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.06);
     position: relative;
-    border: 2px solid transparent;
-    transition: all 0.3s ease;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
     margin-top: 20px;
 }
 .premium-topper-card:hover {
-    transform: translateY(-10px);
+    transform: translateY(-8px);
     border-color: var(--accent-color);
-    box-shadow: 0 15px 35px rgba(244, 180, 0, 0.2);
+    box-shadow: 0 15px 35px rgba(244, 180, 0, 0.15);
 }
 .topper-badge {
     position: absolute;
-    top: -15px;
-    left: 50%;
-    transform: translateX(-50%);
+    top: 27px;
+    left: 27px;
     background: var(--accent-color);
     color: var(--primary-color);
     padding: 5px 15px;
-    border-radius: 20px;
+    border-radius: 12px;
     font-weight: 800;
-    font-size: 14px;
-    box-shadow: 0 4px 10px rgba(244, 180, 0, 0.3);
+    font-size: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
     white-space: nowrap;
-    z-index: 2;
+    z-index: 3;
 }
 .premium-topper-card img {
-    width: 120px;
-    height: 120px;
-    object-fit: cover;
-    border-radius: 50%;
-    border: 4px solid var(--white);
-    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    border-radius: 12px;
+    border: 2px solid var(--border-color);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
     margin-bottom: 20px;
     transition: transform 0.3s;
 }
@@ -1485,20 +1490,21 @@ a {
     transform: scale(1.05);
 }
 .topper-score {
-    font-size: 32px;
+    font-size: 28px;
     font-weight: 800;
     color: var(--secondary-color);
-    line-height: 1;
-    margin-bottom: 10px;
+    line-height: 1.2;
+    margin-bottom: 6px;
 }
 .topper-name {
-    font-size: 20px;
+    font-size: 18px;
     font-weight: 700;
-    color: var(--text-color);
-    margin-bottom: 5px;
+    color: var(--primary-color) !important;
+    margin-bottom: 4px;
 }
 .topper-class {
     color: #6b7280;
+    font-size: 14px;
     font-weight: 500;
     margin: 0;
 }
@@ -1543,11 +1549,11 @@ a {
 .sl-overlay {
     position: absolute;
     inset: 0;
-    background: linear-gradient(to top, rgba(11, 46, 89, 0.9) 0%, transparent 60%);
+    background: linear-gradient(to top, rgba(31, 17, 53, 0.9) 0%, transparent 70%);
     transition: background 0.3s;
 }
 .student-life-card:hover .sl-overlay {
-    background: linear-gradient(to top, rgba(11, 46, 89, 0.95) 0%, rgba(37, 99, 235, 0.3) 100%);
+    background: linear-gradient(to top, rgba(92, 45, 145, 0.95) 0%, rgba(92, 45, 145, 0.3) 100%);
 }
 .sl-content {
     position: relative;
@@ -1663,9 +1669,8 @@ a {
     border-bottom: 3px solid var(--accent-color);
 }
 
-/* Alumni Hero Banner */
 .alumni-hero {
-    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    background: url('school.png') center/cover no-repeat;
     border-bottom: 5px solid var(--accent-color);
     position: relative;
     z-index: 1;
@@ -1674,7 +1679,7 @@ a {
 .alumni-hero-overlay {
     position: absolute;
     inset: 0;
-    background: radial-gradient(circle at 80% 20%, rgba(244, 180, 0, 0.15), transparent 50%);
+    background: linear-gradient(135deg, rgba(31, 17, 53, 0.65) 0%, rgba(31, 17, 53, 0.25) 100%);
     z-index: 2;
 }
 
@@ -1707,17 +1712,17 @@ a {
 }
 
 .btn-navy {
-    background-color: var(--navy-blue) !important;
-    border: 2px solid var(--navy-blue) !important;
+    background-color: var(--primary-color) !important;
+    border: 2px solid var(--primary-color) !important;
     color: var(--white) !important;
     transition: all 0.3s ease !important;
 }
 
 .btn-navy:hover {
-    background-color: var(--secondary-color) !important;
-    border-color: var(--secondary-color) !important;
+    background-color: var(--primary-hover) !important;
+    border-color: var(--primary-hover) !important;
     transform: translateY(-2px) !important;
-    box-shadow: 0 5px 15px rgba(37, 99, 235, 0.3) !important;
+    box-shadow: 0 5px 15px rgba(92, 45, 145, 0.3) !important;
 }
 
 .btn-outline-navy {
@@ -1744,24 +1749,31 @@ a {
 
 /* Topper Image Container */
 .topper-img-container {
-    height: 250px;
+    height: 260px;
     overflow: hidden;
     background-color: #f8fafc;
     display: flex;
     align-items: center;
     justify-content: center;
-    border-bottom: 1px solid var(--border-color);
+    border-radius: 14px;
+    border: 1px solid var(--border-color);
+    margin-bottom: 15px;
+    position: relative;
 }
 
 .topper-img-container img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    transition: transform 0.5s ease;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    border-radius: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+    margin-bottom: 0 !important;
+    transition: transform 0.5s ease !important;
 }
 
 .premium-topper-card:hover .topper-img-container img {
-    transform: scale(1.08);
+    transform: scale(1.08) !important;
 }
 
 /* Alumni Cards styling */
@@ -1787,7 +1799,7 @@ a {
 }
 
 .alumni-form-card .card-header {
-    background: linear-gradient(135deg, var(--navy-blue), var(--secondary-color));
+    background: var(--primary-color);
 }
 
 .alumni-form-card input.form-control,
@@ -1957,7 +1969,7 @@ a {
 
 /* Glassmorphism Trust Badges */
 .trust-badges {
-    background: linear-gradient(90deg, var(--primary-color) 0%, #1e3a8a 100%) !important;
+    background: var(--primary-color);
     padding: 12px 0 !important;
 }
 
@@ -2154,7 +2166,7 @@ a {
     left: 0;
     right: 0;
     padding: 20px;
-    background: linear-gradient(to top, rgba(11, 46, 89, 0.95) 0%, rgba(11, 46, 89, 0.4) 60%, transparent 100%);
+    background: linear-gradient(to top, rgba(31, 17, 53, 0.95) 0%, rgba(31, 17, 53, 0.4) 60%, transparent 100%);
     color: var(--white);
     display: flex;
     flex-direction: column;
