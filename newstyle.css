@@ -1,18 +1,26 @@
 /* CSS Variables */
 
-:root {
-    --primary-color: #5C2D91;
-    --primary-hover: #421F69;
-    --secondary-color: #1F1135;
-    --navy-blue: #1F1135;
-    --accent-color: #D4AF37;
-    --success-color: #2E7D32;
-    --text-color: #241C35;
-    --light-bg: #F8F6FC;
-    --section-bg: #EFEBF7;
-    --white: #FFFFFF;
-    --border-color: #E2DAF0;
-    --font-family: 'Outfit', sans-serif;
+:root{
+
+    --primary-color:#6D5DF6;
+    --primary-hover:#5647E7;
+
+    --secondary-color:#7C3AED;
+    --navy-blue:#4338CA;
+
+    --accent-color:#FFB84D;
+
+    --success-color:#22C55E;
+
+    --text-color:#2F365F;
+
+    --light-bg:#FBFAFF;
+    --section-bg:#F3F0FF;
+
+    --white:#FFFFFF;
+    --border-color:#E7DFFF;
+
+    --font-family:'Outfit',sans-serif;
 }
 
 body {
@@ -104,7 +112,7 @@ a {
 }
 
 .btn-primary {
-    background: linear-gradient(135deg, var(--primary-color), var(--accent-color)) !important;
+    background: linear-gradient(135deg, var(--accent-color), var(--accent-color)) !important;
     border: none !important;
     color: white !important;
     padding: 12px 28px !important;
@@ -120,7 +128,7 @@ a {
 }
 
 .btn-warning {
-    background: linear-gradient(135deg, var(--accent-color), #f7cf8e) !important;
+    background: linear-gradient(135deg, var(--accent-color), var(--accent-color)) !important;
     border: none !important;
     color: var(--navy-blue) !important;
     padding: 12px 28px !important;
@@ -2334,7 +2342,7 @@ a {
     width: 200px;
     height: 200px;
     object-fit: cover;
-    border-radius: 50%;
+    border-radius: 16px;
     border: 6px solid var(--white) !important;
     box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
     transition: all 0.4s ease;
@@ -2348,7 +2356,7 @@ a {
 .founder-circle-bg {
     width: 200px;
     height: 200px;
-    border-radius: 50%;
+    border-radius: 16px;
     transition: all 0.4s ease;
 }
 
@@ -2370,6 +2378,7 @@ a {
 }
 
 .leadership-team-card img {
+    border-radius: 16px !important;
     transition: all 0.4s ease;
 }
 
