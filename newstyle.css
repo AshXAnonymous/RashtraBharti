@@ -196,6 +196,8 @@ a {
 /* Header */
 
 .main-header {
+    position: relative;
+    z-index: 1000;
     background-color: var(--white);
     border-bottom: 4px solid var(--accent-color);
 }
